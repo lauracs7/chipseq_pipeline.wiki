@@ -45,3 +45,17 @@ Shifting model arguments
 `--nolambda`: do not consider the local bias/lambda at peak candidate regions
 
 `--broad`: broad peak calling
+
+**Output files**
+
+_peaks.narrowPeak: BED6+4 format file which contains the peak locations together with peak summit, pvalue and qvalue
+
+_peaks.xls: a tabular file which contains information about called peaks. Additional information includes pileup and fold enrichment
+
+_summits.bed: peak summits locations for every peak. To find the motifs at the binding sites, this file is recommended
+
+_model.R: an R script which you can use to produce a PDF image about the model based on your data and cross-correlation plot
+
+_control_lambda.bdg: bedGraph format for input sample
+
+_treat_pileup.bdg: bedGraph format for treatment sample
