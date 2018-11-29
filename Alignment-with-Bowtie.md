@@ -7,7 +7,7 @@ You can download Bowtie2 [here](http://bowtie-bio.sf.net/bowtie2)
 
 **Usage**
 
-`bowtie2 [options]-x <bt2-idx> {-1 <m1> -2 <m2> | -U <r> | --interleaved <i>} -S [<sam>]``
+`bowtie2 [options]-x <bt2-idx> {-1 <m1> -2 <m2> | -U <r> | --interleaved <i>} -S [<sam>]`
 
 **Main arguments**
 
